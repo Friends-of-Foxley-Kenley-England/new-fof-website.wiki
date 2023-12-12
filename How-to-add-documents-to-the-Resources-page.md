@@ -1,3 +1,5 @@
+How-to video here (no sound):  https://drive.google.com/file/d/198hovphptetmGYLfFg9ST0XdN28KFCXy/view?usp=drive_link
+
 * Login to contentful
 * Go to <https://app.contentful.com/spaces/jnd8s5ezvg4b/environments/master/entries/3P8qGgc4T3bn33Qfx8r2gN?focusedField=title>
 - Scroll to the bottom of the page
