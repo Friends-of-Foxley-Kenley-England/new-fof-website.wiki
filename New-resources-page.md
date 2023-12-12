@@ -11,6 +11,7 @@
   - Specify the description for internal use. The description won't show on the site, but might be useful to understand what the file is and why it's there later on
   - Upload the file(s)
   - Press "Publish"
+  - Close the screen that popped up
 - Drag the files and move them up/down for them to show in that order on the Resources page
 
 Add dieo recording of how to manage
