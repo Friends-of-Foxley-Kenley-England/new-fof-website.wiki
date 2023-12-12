@@ -1,11 +1,16 @@
 * Login to contentful
-* Go to <https://app.contentful.com/spaces/jnd8s5ezvg4b/assets/6bm0w0UMkFMwHPZu19BThf>
-  * go to the "media" tab
-  * "Add asset"
-* Specify the title of the file.  This will be shown on the website, so make sure it is concise and clear for people visiting the site.
-* Specify the description for internal use.  The description won't show on the site, but might be useful to understand what the file is and why it's there later on
-* Upload the file(s)
-* Press "Publish"
+* Go to <https://app.contentful.com/spaces/jnd8s5ezvg4b/environments/master/entries/3P8qGgc4T3bn33Qfx8r2gN?focusedField=title>
+- Scroll to the bottom of the page
+- Select "+ Add media"
+![image](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/assets/20887184/d7f57d50-e4f3-4361-b8b1-1ffae767277f)
+- "Add existing media": if you've already uploaded the file, then use this option and select the file you want to show on the resources page
+- "Add new media": this allows you to upload the file you want to add to the resources page
+  - Specify the title of the file. This will be shown on the website, so make sure it is concise and clear for people visiting the site.
+  - Specify the description for internal use. The description won't show on the site, but might be useful to understand what the file is and why it's there later on
+  - Upload the file(s)
+  - Press "Publish"
+  - Close the screen that popped up
+- Drag the files and move them up/down for them to show in that order on the Resources page
 
 
 ![Screenshot 2023-06-24 221243](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/assets/20887184/6a8d3691-f2eb-43a2-a85b-55712289a0ce)
