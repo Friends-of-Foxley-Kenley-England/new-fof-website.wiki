@@ -1,7 +1,5 @@
 
-- https://app.contentful.com/spaces/jnd8s5ezvg4b/environments/test-gallery/entries/3P8qGgc4T3bn33Qfx8r2gN?focusedField=title <--- update this link
-
-
+- https://app.contentful.com/spaces/jnd8s5ezvg4b/environments/master/entries/3P8qGgc4T3bn33Qfx8r2gN?focusedField=title
 - Scroll to the bottom of the page
 - Select "+ Add media"
 ![image](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/assets/20887184/d7f57d50-e4f3-4361-b8b1-1ffae767277f)
@@ -13,5 +11,8 @@
   - Press "Publish"
   - Close the screen that popped up
 - Drag the files and move them up/down for them to show in that order on the Resources page
+
+
+See this video for how to add new resources:  https://drive.google.com/file/d/198hovphptetmGYLfFg9ST0XdN28KFCXy/view?usp=drive_link
 
 Add dieo recording of how to manage
