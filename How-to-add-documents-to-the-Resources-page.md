@@ -13,6 +13,7 @@ How-to video here (no sound):  https://drive.google.com/file/d/198hovphptetmGYLf
   - Press "Publish"
   - Close the screen that popped up
 - Drag the files and move them up/down for them to show in that order on the Resources page
+- When finished, press "publish" for the changes to take effect on the website
 
 
 ![Screenshot 2023-06-24 221243](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/assets/20887184/6a8d3691-f2eb-43a2-a85b-55712289a0ce)
