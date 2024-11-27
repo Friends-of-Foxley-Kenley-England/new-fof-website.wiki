@@ -1,7 +1,7 @@
 How-to video here (no sound):  https://drive.google.com/file/d/198hovphptetmGYLfFg9ST0XdN28KFCXy/view?usp=drive_link
 
 * Login to contentful
-* Go to <https://app.contentful.com/spaces/jnd8s5ezvg4b/environments/master/entries/3P8qGgc4T3bn33Qfx8r2gN?focusedField=title>
+* Go to the [Resources entry](https://app.contentful.com/spaces/jnd8s5ezvg4b/views/entries?id=f1mEaNYoii51gO9h)
 - Scroll to the bottom of the page
 - Select "+ Add media"
 ![image](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/assets/20887184/d7f57d50-e4f3-4361-b8b1-1ffae767277f)
