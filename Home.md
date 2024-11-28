@@ -1,6 +1,12 @@
-Add suggestions, new feature ideas to this page: https://github.com/Friends-of-Foxley-Kenley-England/poc-new-website/discussions 
+## Major changes to the website
+Add suggestions and new feature ideas to this page: https://github.com/Friends-of-Foxley-Kenley-England/poc-new-website/discussions 
+
+## Content changes to the website
+
+Lots of the site content comes from Contentful, so you need to login to Contentful to make changes.  Some areas of the site are "hardcoded" and require a software developer to make the changes.  
 
 
+### Contentful
 You always need to publish content for your changes to take effect on the website
 
 Pages and their structure
