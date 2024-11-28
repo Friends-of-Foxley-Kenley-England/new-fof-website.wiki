@@ -1,5 +1,3 @@
-How-to video here (no sound):  https://drive.google.com/file/d/198hovphptetmGYLfFg9ST0XdN28KFCXy/view?usp=drive_link
-
 The resources page is updated by updating the `Resources page` entry.  This page only needs one entry so don't create new ones, just update the existing one
 
 
