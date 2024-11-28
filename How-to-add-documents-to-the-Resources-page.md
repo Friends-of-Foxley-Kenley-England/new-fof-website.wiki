@@ -9,7 +9,7 @@ How-to video here (no sound):
 
 
 ### Steps
-**Update the existing entry, don't add a new one**
+Note: **Update the existing entry, don't add a new one**
 
 * Login to contentful
 * Go to the [Resources entry](https://app.contentful.com/spaces/jnd8s5ezvg4b/views/entries?id=f1mEaNYoii51gO9h)
