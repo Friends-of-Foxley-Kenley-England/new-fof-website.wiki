@@ -10,5 +10,12 @@ eg currently "Sally" shows 3rd in the list, but you want her at the top.  All ot
 ## Updating the contact information
 * Login to contentful
 * Go to <https://app.contentful.com/spaces/jnd8s5ezvg4b/views/entries?id=EzCOKvJLC9WnNwVO>
+* Check for the role of the contact you want to update.  If the role exists you may just want to update this entry.  If not create a new contact detail.
+* Add new contact detail:
+  * Add entry > Contact Detail
+  * Ensure you enter a role, and a name.  Most of the fields are optional
+  * You should consider where in the contact page you want this new contact to show
 * Update existing details: 
-  * Select the entries you want to update
+  * Select the entry you want to update
+  * Check the display order to ensure it appears where you want it on the contact page
+* Press "Publish" when happy, and this will show on the website within a few minutes
