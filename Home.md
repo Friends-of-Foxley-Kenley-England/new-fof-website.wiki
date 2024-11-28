@@ -1,5 +1,5 @@
 ## Major changes to the website
-Add suggestions and new feature ideas to this page: https://github.com/Friends-of-Foxley-Kenley-England/poc-new-website/discussions 
+Add suggestions and new feature ideas on this page: https://github.com/Friends-of-Foxley-Kenley-England/poc-new-website/discussions 
 
 ## Content changes to the website
 
