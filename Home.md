@@ -16,6 +16,7 @@ Pages and their structure
 - Resources -> Single entry for the page
 
 
+#### How to
 - [How to add documents to the Resources page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-add-documents-to-the-Resources-page)
 -[How to update contacts on the contact page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-update-contacts-on-the-contact-page)
 -[]()
