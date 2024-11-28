@@ -1,0 +1,14 @@
+The contact page uses the Contact Details entries for the names, positions and contact information.
+
+![Screenshot 2024-11-28 171046](https://github.com/user-attachments/assets/2e4b06ee-7575-4dac-9776-062b218aa47e)
+
+## Ordering of contect details on the contact page
+The "Display order" field allows you to customise the order in which the contact details show.  Contacts will be ordered by number low to high:  (currently 1,2,3,4,5,6,7).  If you want to move a contact up a few spots, then update the contact display order, then check the other contact details have a number in sequence with the change you just made.  
+
+eg currently "Sally" shows 3rd in the list, but you want her at the top.  All other contact details have display orders: 1,2,3,4,5.  So you would change her dislay order to 1, then the other people with display order of 1 and 2 should be changed to 2 and 3 as you see fit.
+
+## Updating the contact information
+* Login to contentful
+* Go to <https://app.contentful.com/spaces/jnd8s5ezvg4b/views/entries?id=EzCOKvJLC9WnNwVO>
+* Update existing details: 
+  * Select the entries you want to update
