@@ -1,7 +1,9 @@
 How-to video here (no sound):  https://drive.google.com/file/d/198hovphptetmGYLfFg9ST0XdN28KFCXy/view?usp=drive_link
 
-Note:  there is only one resources entry.  Don't create new ones, just update the existing one
+The resources page is updated by updating the `Resources page` entry.  This page only needs one entry so don't create new ones, just update the existing one
 
+
+## How to update
 * Login to contentful
 * Go to the [Resources entry](https://app.contentful.com/spaces/jnd8s5ezvg4b/views/entries?id=f1mEaNYoii51gO9h)
 - Scroll to the bottom of the page
