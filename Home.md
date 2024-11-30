@@ -7,6 +7,9 @@ Lots of the site content comes from Contentful, so you need to login to Contentf
 
 
 ### Contentful
+
+Contentful allows non-developers to be able to change content on the website quickly and easily.  If you need access, then contact Eloise 
+
 You always need to publish content for your changes to take effect on the website
 
 Pages and their structure
@@ -19,6 +22,6 @@ Pages and their structure
 #### How to
 - [Add documents to the Resources page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-add-documents-to-the-Resources-page)        
 - [Update contacts on the contact page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-update-contacts-on-the-contact-page)        
--[]()
+-[How to add work days](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-add-work-days)
 -[]()
 -[]()
