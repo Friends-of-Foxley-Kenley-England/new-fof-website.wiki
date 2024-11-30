@@ -1,4 +1,4 @@
-The `/work-days/` page lists all the word days that have been added to contentful.
+The `/work-days` page lists all the word days that have been added to contentful.
 
 When you click on a work day, you see the full information about the workday
 
@@ -8,7 +8,12 @@ When you click on a work day, you see the full information about the workday
 * Edit existing entry if one exists
 * Add new entry:
   * `Add entry` > `Work Day`
-  * Title:
+  * Set the Title, this is displayed on the website:
     * Format:  `DD/MM/YYYY (Day of week)`
     * Example: `27/11/2024 (Wednesday)`
+  * Set the date, this is used for ordering of the workdays, and other purposes
+  * Select the Meeting time
+  * Select the Meeting point what3words 
+  * Set the Short description of workday.  This is shown on the `/work-days` page, so is important to set so there's a preview of what we'll be working on that day.
+* Press "Publish" when happy, and this will show on the website within a few minutes
  
