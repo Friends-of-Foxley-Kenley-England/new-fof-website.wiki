@@ -21,7 +21,6 @@ Pages and their structure
 
 #### How to
 - [Add documents to the Resources page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-add-documents-to-the-Resources-page)        
-- [Update contacts on the contact page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-update-contacts-on-the-contact-page)        
--[How to add work days](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-add-work-days)      
--[]()
--[]()
+- [Update contacts on the contact page](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-update-contacts-on-the-contact-page)     
+- [How to add work days](https://github.com/Friends-of-Foxley-Kenley-England/new-fof-website/wiki/How-to-add-work-days)      
+- []()
