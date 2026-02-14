@@ -16,4 +16,10 @@ When you click on a work day, you see the full information about the workday
   * Select the Meeting point what3words 
   * Set the Short description of workday.  This is shown on the `/work-days` page, so is important to set so there's a preview of what we'll be working on that day.
 * Press "Publish" when happy, and this will show on the website within a few minutes
- 
+
+
+
+Locations:
+- `tune.then.global (Burwood Avenue)`
+- `loves.final.needed (Woodland Way Entrance)`
+- `drives.slime.gates (Top path picnic tables Sherwood Oaks Sherwood Glade)`
